@@ -7,6 +7,7 @@ Yakın Doğu Üniversitesi'nde İngilizce Yazılım Mühendisliği 3. sınıf ö
 | Proje | Ne yapıyor | Teknolojiler | Bağlantı |
 | --- | --- | --- | --- |
 | [Hotel Management System](https://github.com/furkaneneskum/hotel-management-system) | Pansiyon için masaüstü rezervasyon, oda ve ödeme takibi | JavaScript, Electron | – |
+| [Lodos](https://github.com/furkaneneskum/lodos) | İstanbul'da 3D bir kuleyi ve dairelerini gezdiren telefon uygulaması | React Native, WebGL, FastAPI, Blender | [Uygulama](https://furkaneneskum.github.io/lodos/) |
 | [Cafe QR Menu and Ordering System](https://github.com/furkaneneskum/kafe-qr-menu) | QR kodla sipariş ve personel paneli | Python, FastAPI, SQLite | [Canlı demo](https://kafe-qr-menu-74pw.onrender.com) |
 | [Barber Appointment System](https://github.com/furkaneneskum/berber-randevu) | Üyeliksiz berber randevusu ve dükkân paneli | Python, FastAPI, SQLite | [Canlı demo](https://berber-randevu-nav6.onrender.com) |
 | [Virtual Stock Club](https://github.com/furkaneneskum/borsa-kulubu) | Arkadaşlarla sanal parayla borsa yarışı | Python, FastAPI, SQLite | [Canlı demo](https://borsa-kulubu.onrender.com) |
